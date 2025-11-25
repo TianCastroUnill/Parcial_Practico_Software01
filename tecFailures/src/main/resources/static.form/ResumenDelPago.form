@@ -1,0 +1,36 @@
+{
+  "components": [
+    {
+      "label": "Estado del pago",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1t341pn",
+        "columns": null
+      },
+      "id": "Field_0435vso",
+      "key": "textfield_d2z3j9",
+      "defaultValue": "estadoPago"
+    },
+    {
+      "label": "Saldo del cliente",
+      "type": "number",
+      "layout": {
+        "row": "Row_1ba7wjy",
+        "columns": null
+      },
+      "id": "Field_0r9v2ya",
+      "key": "saldoCliente",
+      "description": "Tener en cuenta lo siguiente : Puede ser a favor o en contra",
+      "defaultValue": 0
+    }
+  ],
+  "type": "default",
+  "id": "Form_0cglegk",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.40.1"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}
